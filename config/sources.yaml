@@ -1,0 +1,122 @@
+keywords:
+  - ai agent
+  - llm agent
+  - agentic
+  - multi-agent
+  - tool use
+  - function calling
+  - MCP
+  - model context protocol
+  - agent framework
+  - agent orchestration
+  - autonomous agent
+  - reasoning agent
+  - agent workflow
+
+rss_feeds:
+  # === AI 公司官方 Blog ===
+  - name: OpenAI Blog
+    url: https://openai.com/news/rss.xml
+    category: company
+
+  - name: Anthropic Blog
+    url: https://raw.githubusercontent.com/conoro/anthropic-engineering-rss-feed/main/anthropic_engineering_rss.xml
+    category: company
+
+  - name: Google DeepMind
+    url: https://deepmind.com/blog/feed/basic/
+    category: company
+
+  - name: Google AI
+    url: https://blog.google/technology/ai/rss/
+    category: company
+
+  - name: Hugging Face
+    url: https://huggingface.co/blog/feed.xml
+    category: company
+
+  - name: Cohere
+    url: https://txt.cohere.ai/rss/
+    category: company
+
+  - name: Meta Engineering
+    url: https://engineering.fb.com/feed/
+    category: company
+
+  # === Agent 框架 & 工具 ===
+  - name: LangChain Blog
+    url: https://blog.langchain.com/rss/
+    category: framework
+
+  - name: LangChain Releases
+    url: https://github.com/langchain-ai/langchain/releases.atom
+    category: framework
+
+  - name: CrewAI Releases
+    url: https://github.com/crewAIInc/crewAI/releases.atom
+    category: framework
+
+  - name: OpenAI Agents SDK
+    url: https://github.com/openai/openai-agents-python/releases.atom
+    category: framework
+
+  - name: Google ADK
+    url: https://github.com/google/adk-python/releases.atom
+    category: framework
+
+  - name: Anthropic SDK
+    url: https://github.com/anthropics/anthropic-sdk-python/releases.atom
+    category: framework
+
+  # === 重要人物 Blog / Newsletter ===
+  - name: Simon Willison
+    url: https://simonwillison.net/atom/everything/
+    category: people
+
+  - name: "Ahead of AI (Sebastian Raschka)"
+    url: https://magazine.sebastianraschka.com/feed
+    category: people
+
+  - name: "Deep Learning Focus (Cameron Wolfe)"
+    url: https://cameronrwolfe.substack.com/feed
+    category: people
+
+  # === 學術來源 ===
+  - name: arXiv cs.AI
+    url: https://rss.arxiv.org/rss/cs.AI
+    category: academic
+
+  - name: arXiv cs.MA
+    url: https://rss.arxiv.org/rss/cs.MA
+    category: academic
+
+  - name: BAIR Blog
+    url: https://bair.berkeley.edu/blog/feed.xml
+    category: academic
+
+  - name: HF Daily Papers
+    url: https://papers.takara.ai/api/feed
+    category: academic
+
+  # === 科技新聞 ===
+  - name: Hacker News AI Agent
+    url: https://hnrss.org/newest?q=AI+agent
+    category: news
+
+  - name: TechCrunch AI
+    url: https://techcrunch.com/category/artificial-intelligence/feed/
+    category: news
+
+  - name: VentureBeat AI
+    url: https://venturebeat.com/category/ai/feed/
+    category: news
+
+github_trending:
+  search_queries:
+    - "ai agent"
+    - "llm agent"
+    - "agent framework"
+    - "agentic"
+    - "mcp server"
+  min_stars: 50
+  created_within_days: 7

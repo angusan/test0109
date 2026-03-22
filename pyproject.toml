@@ -1,0 +1,10 @@
+[project]
+name = "claude-follower"
+version = "0.1.0"
+description = "AI Agent daily digest bot - collects and summarizes AI agent news via Telegram"
+requires-python = ">=3.11"
+dependencies = [
+    "feedparser>=6.0.12",
+    "httpx>=0.28.1",
+    "pyyaml>=6.0.3",
+]
